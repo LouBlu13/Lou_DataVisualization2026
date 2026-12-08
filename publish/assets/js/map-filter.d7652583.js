@@ -1,0 +1,1 @@
+document.getElementById('minimap').setAttribute('filter', 'url(#miniEmboss)');

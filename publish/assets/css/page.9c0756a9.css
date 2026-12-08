@@ -1,0 +1,28 @@
+/* Seiten ausserhalb der Anwendung: 404, Impressum, Datenschutz */
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/space-grotesk-400.4a5dca7c.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:700;font-display:swap;src:url(../fonts/space-grotesk-700.0ea52599.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/ibm-plex-mono-400.1299066a.woff2) format('woff2')}
+:root{--bg:#E3E8EF;--ink:#3A4658;--muted:#5A6678;--shadow-dark:#A9B4C4;--shadow-light:#fff;
+  --space-1:4px;--space-2:8px;--space-3:16px;--space-4:24px;--space-5:32px;--space-6:48px;--radius:26px}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:var(--space-4);
+  background:var(--bg);color:var(--ink);font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.55}
+main{width:min(760px,100%);padding:var(--space-6) clamp(24px,5vw,44px);border-radius:var(--radius);background:var(--bg);
+  box-shadow:10px 10px 26px var(--shadow-dark),-10px -10px 26px var(--shadow-light)}
+h1{margin:0 0 var(--space-3);font-size:clamp(24px,3.4vw,32px);letter-spacing:-.4px;
+  text-shadow:1px 1px 1px #fff,-1px -1px 1px rgba(169,180,196,.6)}
+h2{margin:var(--space-5) 0 var(--space-2);font-size:clamp(16px,2vw,19px)}
+p,li{max-width:68ch;font-size:16px}
+p{margin:0 0 var(--space-3)}
+ul{margin:0 0 var(--space-3);padding-left:1.2em}
+a{color:#0A31F5;text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid #1f64c3;outline-offset:3px;border-radius:4px}
+.kicker{margin:0 0 var(--space-2);font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.todo{padding:var(--space-2) var(--space-3);border-radius:12px;background:rgba(169,180,196,.18);font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--muted)}
+.back{display:inline-block;margin-top:var(--space-5);padding:12px 20px;border-radius:19px;background:var(--bg);color:var(--ink);
+  font-size:15px;text-decoration:none;box-shadow:4px 4px 9px var(--shadow-dark),-4px -4px 9px var(--shadow-light)}
+.back:hover{box-shadow:inset 3px 3px 7px var(--shadow-dark),inset -3px -3px 7px var(--shadow-light)}
+footer{margin-top:var(--space-5);font-size:13px;color:var(--muted)}
+footer a{color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
